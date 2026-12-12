@@ -1,6 +1,6 @@
 {
   "name": "housekeeping",
-  "version": "4.0.49",
+  "version": "4.0.50",
   "private": true,
   "main": "./index.mjs",
   "type": "module",
